@@ -1,0 +1,8 @@
+a = [101, 105, 102, 108, 103]
+
+n = int(input("Enter roll number: "))
+
+if n in a:
+    print("Position:", a.index(n))
+else:
+    print("Not found")
