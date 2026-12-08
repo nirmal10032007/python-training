@@ -1,0 +1,9 @@
+temp = [31, 29, 34, 36, 30]
+
+low = temp[0]
+
+for i in temp:
+    if i < low:
+        low = i
+
+print("Lowest:", low)
